@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "1. Check dataset",   "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/tools/check_dataset.py", "console": "integratedTerminal" },
+    { "name": "2. Train model",     "type": "debugpy", "request": "launch", "module": "ai.train", "console": "integratedTerminal" },
+    { "name": "3. Evaluate model",  "type": "debugpy", "request": "launch", "module": "ai.evaluate", "console": "integratedTerminal" },
+    { "name": "4. SCADA (demo, no model)", "type": "debugpy", "request": "launch", "module": "scada.app", "args": ["--demo"], "console": "integratedTerminal" },
+    { "name": "5. SCADA (with trained model)", "type": "debugpy", "request": "launch", "module": "scada.app", "console": "integratedTerminal" },
+    { "name": "6. OPC UA mock PLC server", "type": "debugpy", "request": "launch", "module": "opc_comm.server", "console": "integratedTerminal" }
+  ]
+}

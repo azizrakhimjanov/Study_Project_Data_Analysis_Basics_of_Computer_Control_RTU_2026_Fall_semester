@@ -1,0 +1,12 @@
+# --- AI part (lectures: PyTorch, image classification) ---
+torch            # deep-learning framework (models, training loop, tensors)
+torchvision      # image datasets + transforms (resize, augmentation, ImageFolder)
+scikit-learn     # train/val split, confusion matrix, ROC/AUC, precision/recall
+numpy            # arrays (lecture: Numpy)
+pillow           # opening/saving images
+matplotlib       # all plots (lecture: data visualization)
+# --- OPC UA part (optional, 50 points) ---
+asyncua          # pure-Python OPC UA client/server
+# --- testing ---
+pytest           # runs tests/test_smoke.py
+# NOTE: Tkinter (the SCADA GUI) is part of Python itself - it is NOT installed with pip.
